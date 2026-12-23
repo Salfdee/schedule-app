@@ -1,0 +1,16 @@
+# Виртуальные окружения
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Пользовательские файлы
+schedules/
+
+# Архивы и IDE
+*.zip
+.idea/
+.vscode/
