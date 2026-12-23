@@ -31,7 +31,14 @@
 | `subjects.json` | Справочник «учитель → предмет» (в том числе по дням недели) |
 | `requirements.txt` | Зависимости |
 
-## Установка и запуск
+## Готовый exe (Windows)
+
+Если не хочется ставить Python: скачай архив из раздела
+[Releases](https://github.com/Salfdee/schedule-app/releases/latest), распакуй
+его в отдельную папку и запусти `ScheduleApp.exe`. Рядом должен лежать
+`subjects.json` — впиши туда своих учителей.
+
+## Установка из исходников
 
 Нужен Python 3.10+.
 
